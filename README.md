@@ -33,4 +33,4 @@ La parte sui veicoli elettrici è un allenamento e non sostituisce la formazione
 
 ## Licenza d'uso
 
-© 2026 Andrea Aldini – Tutti i diritti riservati. GiSquare Veicoli è gratuito per studio, didattica e uso personale, alle condizioni del [contratto di licenza d'uso](LICENSE.md); il trattamento dei dati è descritto nell'[informativa sulla privacy](legal/INFORMATIVA-PRIVACY.md). Non è consentito ripubblicare, vendere, modificare o decompilare il programma.
+© 2026 Andrea Aldini – Tutti i diritti riservati. GiSquare Veicoli è gratuito per studio, didattica e uso personale, alle condizioni del [contratto di licenza d'uso](LICENSE.md); il trattamento dei dati è descritto nell'[informativa sulla privacy](legal/INFORMATIVA-PRIVACY.md); i componenti di terzi (solo i caratteri incorporati nelle guide PDF) sono elencati in [Licenze di terzi](legal/LICENZE-DI-TERZI.md). Non è consentito ripubblicare, vendere, modificare o decompilare il programma.
