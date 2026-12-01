@@ -6,7 +6,7 @@ Laboratorio virtuale di **impianti elettrici del veicolo**: un banco didattico c
 
 **Sito: https://gisquarecircuiti.github.io/GiSquareVeicoli/**
 
-Si può anche scaricare la pagina del simulatore (`app/index.html`) e aprirla con un doppio clic: funziona anche senza Internet.
+Si può anche installare come app dal browser (icona «Installa» nella barra dell’indirizzo): si apre in una finestra sua e funziona anche senza Internet.
 
 ## Cosa si fa
 

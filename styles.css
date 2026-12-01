@@ -276,3 +276,9 @@ h2 em, h1 em { color: var(--verde-scuro); }
 
 .coppia { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 56px; }
 @media (max-width: 960px) { .coppia { grid-template-columns: 1fr; gap: 24px; } }
+
+/* installazione come app */
+.installa { margin: 26px 0 0; padding: 18px 20px; border: 1px solid var(--linea); border-radius: 12px; max-width: 560px; }
+.installa h3 { margin: 0 0 8px; font-size: 16px; }
+.installa ul { margin: 0 0 10px; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; line-height: 1.5; }
+.installa p { margin: 0; font-size: 13px; color: var(--tenue); }
