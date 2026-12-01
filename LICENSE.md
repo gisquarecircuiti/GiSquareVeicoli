@@ -1,8 +1,8 @@
 # Contratto di licenza d'uso
 **GiSquare Veicoli – laboratorio di impianti elettrici del veicolo · licenza d'uso gratuita**
-Versione del contratto: 1.0 – 25 novembre 2026
+Versione del contratto: 1.1 – 1 dicembre 2026
 
-Leggi con attenzione queste condizioni. Il contratto vale per il programma GiSquare Veicoli in tutte le sue forme: la **versione web**, che si usa nel browser dal sito ufficiale, e il **file della pagina** scaricato dal sito ufficiale e aperto sul proprio dispositivo, anche senza Internet; dove non è specificato, “programma” indica entrambe. Usando il programma, oppure premendo “Accetto” alla prima apertura, accetti il presente contratto. Se non lo accetti, non usare il programma: chiudi la pagina e cancella il file eventualmente scaricato.
+Leggi con attenzione queste condizioni. Il contratto vale per il programma GiSquare Veicoli, la **versione web** che si usa nel browser dal sito ufficiale, anche **installata come app** dal browser (“GiSquare Veicoli”): in questo caso il browser ne conserva una copia sul dispositivo per l'uso senza connessione. Nel contratto “programma” indica la versione web in entrambi i modi d'uso. Usando il programma, oppure premendo “Accetto” alla prima apertura, accetti il presente contratto. Se non lo accetti, non usare il programma: chiudi la pagina e disinstalla l'app eventualmente installata.
 
 ## 1. Le parti
 - **Licenziante**: Andrea Aldini, autore e titolare di tutti i diritti sul programma (contatto: gisquare.circuiti@gmail.com).
@@ -11,24 +11,24 @@ Leggi con attenzione queste condizioni. Il contratto vale per il programma GiSqu
 ## 2. Cosa è concesso
 Il Licenziante concede all'Utente, **gratuitamente** e **a tempo indeterminato**, una licenza d'uso personale, non esclusiva e non trasferibile, per:
 - usare la versione web aprendola dal sito ufficiale, su quanti dispositivi vuole;
-- scaricare il file della pagina dal sito ufficiale e usarlo sui propri dispositivi, anche senza connessione;
+- installarla come app dal browser sui propri dispositivi; il browser ne conserva una copia per l'uso senza connessione;
 - usare il programma per **studio, didattica e uso personale**: a lezione, in laboratorio, per imparare o per esercitarsi, senza fini di lucro.
 
-Il programma è pensato soprattutto per la **scuola e la formazione** ed è **gratuito per tutti** (studenti, docenti, scuole e privati): non esistono versioni a pagamento. Si apre e si scarica **solo dal canale ufficiale indicato dal Licenziante**, cioè il sito del programma, https://gisquarecircuiti.github.io/GiSquareVeicoli/, e la sua pagina GitHub, https://github.com/gisquarecircuiti/GiSquareVeicoli.
+Il programma è pensato soprattutto per la **scuola e la formazione** ed è **gratuito per tutti** (studenti, docenti, scuole e privati): non esistono versioni a pagamento. Si apre e si installa **solo dal canale ufficiale indicato dal Licenziante**, cioè il sito del programma, https://gisquarecircuiti.github.io/GiSquareVeicoli/, e la sua pagina GitHub, https://github.com/gisquarecircuiti/GiSquareVeicoli.
 
 ### Scuole e istituti scolastici
 Le scuole, gli istituti di istruzione e gli enti di formazione possono, **gratuitamente e senza chiedere altra autorizzazione**:
 - usare la versione web su tutti i dispositivi dell'istituto e diffondere il **collegamento al sito ufficiale** (per esempio nel registro elettronico, nelle classi virtuali, tra i preferiti o le app dei dispositivi gestiti), compresi i collegamenti alle verifiche preparate dai docenti;
-- conservare una copia del file della pagina scaricato dal canale ufficiale e **usarla e distribuirla all'interno dell'istituto** (laboratori, aule, rete interna, dispositivi gestiti) a docenti, personale tecnico e studenti, per l'uso didattico, senza modificarla e con tutti gli avvisi e i documenti legali intatti;
+- **installare il programma come app** su tutti i dispositivi dell'istituto (laboratori, aule, dispositivi gestiti, anche con gli strumenti di gestione centralizzata dei dispositivi), per l'uso didattico di docenti, personale tecnico e studenti, senza modificarlo e con tutti gli avvisi e i documenti legali intatti;
 - consentire agli studenti di usare il programma anche sui propri dispositivi e a casa, per lo studio e i compiti, finché sono iscritti all'istituto.
 
-L'istituto non può pubblicare il file su siti o piattaforme accessibili al pubblico né darlo a persone estranee all'istituto: a chi è interessato si indica il canale ufficiale. Per i corsi a pagamento organizzati da enti privati vale il punto 4.
+L'istituto non può copiare i file del programma per pubblicarli su siti o piattaforme accessibili al pubblico né darli a persone estranee all'istituto: a chi è interessato si indica il canale ufficiale. Per i corsi a pagamento organizzati da enti privati vale il punto 4.
 
 La licenza dura senza limiti di tempo e termina solo nei casi del punto 14.
 
 ## 3. Cosa non è consentito
 Salvo autorizzazione scritta del Licenziante, l'Utente **non può**:
-- dare, inviare, pubblicare, copiare o mettere a disposizione di altri il programma o il file della pagina (anche gratuitamente o in rete, per esempio su siti o piattaforme di condivisione accessibili al pubblico), salvo quanto le scuole possono fare ai sensi del punto 2: chi è interessato va indirizzato al **canale ufficiale** del Licenziante, così ciascuno riceve sempre la versione aggiornata;
+- dare, inviare, pubblicare, copiare o mettere a disposizione di altri il programma o i suoi file (anche gratuitamente o in rete, per esempio su siti o piattaforme di condivisione accessibili al pubblico), salvo quanto le scuole possono fare ai sensi del punto 2: chi è interessato va indirizzato al **canale ufficiale** del Licenziante, così ciascuno riceve sempre la versione aggiornata;
 - copiare o ripubblicare i file del programma (pagina, codice, motore di calcolo, grafica) su altri siti, server o piattaforme, o presentarlo come parte di un altro sito o servizio;
 - vendere, noleggiare, prestare, concedere in sublicenza il programma;
 - modificare, tradurre, decompilare o disassemblare il programma, o ricavarne opere derivate, salvo nei casi consentiti dalla legge sul diritto d'autore (articoli 64-ter e 64-quater della Legge 633/1941);
@@ -52,7 +52,7 @@ Le eventuali parti di terzi contenute nel programma sono distribuite con le risp
 Il Licenziante può migliorare il programma con nuove versioni. I file .gsv salvati restano apribili dalle versioni successive per quanto possibile, ma la compatibilità non è garantita in ogni caso: conviene conservare una copia dei propri lavori. I codici delle verifiche restano validi per quanto possibile, ma un codice preparato con una versione può non funzionare con versioni molto diverse.
 
 ## 8. Aggiornamenti
-La **versione web** è sempre quella pubblicata in quel momento sul sito ufficiale: il Licenziante la aggiorna senza preavviso e può modificarla, sospenderla o non renderla più disponibile in qualsiasi momento. Il file scaricato non si aggiorna da solo: la versione aggiornata si scarica di nuovo dal canale ufficiale. Se il contratto cambia, la nuova versione viene mostrata alla prima apertura successiva e va accettata per continuare a usare il programma.
+La **versione web** è sempre quella pubblicata in quel momento sul sito ufficiale: il Licenziante la aggiorna senza preavviso e può modificarla, sospenderla o non renderla più disponibile in qualsiasi momento. L'app installata si aggiorna da sola quando il dispositivo è connesso; senza connessione si usa la copia dell'ultimo aggiornamento. Se il contratto cambia, la nuova versione viene mostrata alla prima apertura successiva e va accettata per continuare a usare il programma.
 
 ## 9. Avvertenze sull'uso dei risultati
 Il programma è uno strumento **didattico e di simulazione**. I risultati sono calcolati con modelli semplificati: **non sono certificati**, i valori dei componenti sono tipici e possono essere diversi da quelli di un veicolo reale, e non sostituiscono la documentazione del costruttore. Non vanno usati da soli per riparare, modificare o verificare veicoli e impianti reali. I lavori sugli impianti dei veicoli vanno eseguiti da persone qualificate, nel rispetto delle norme vigenti e delle istruzioni del costruttore.
@@ -74,7 +74,7 @@ L'Utente può segnalare errori e proporre miglioramenti all'indirizzo gisquare.c
 Il trattamento dei dati è descritto nell'**Informativa sulla privacy** presente nel programma. Il programma non raccoglie né invia all'autore i tuoi dati personali, i tuoi banchi o i risultati delle verifiche. La versione web viene scaricata dal sito ufficiale, ospitato da GitHub Pages, e conserva nel browser solo l'accettazione del contratto, le preferenze dell'interfaccia, i banchi degli esercizi e il nome e la classe scritti nell'ultima scheda, come spiegato nell'informativa.
 
 ## 14. Risoluzione
-Se l'Utente non rispetta questo contratto, la licenza termina automaticamente e l'Utente deve smettere di usare il programma e cancellarlo, compreso il file eventualmente scaricato.
+Se l'Utente non rispetta questo contratto, la licenza termina automaticamente e l'Utente deve smettere di usare il programma e disinstallare l'app eventualmente installata.
 
 ## 15. Legge applicabile e foro
 Il contratto è regolato dalla legge italiana. Per le controversie con un Utente che agisce come consumatore è competente il giudice del luogo di residenza o domicilio del consumatore; negli altri casi è competente il foro del luogo di residenza del Licenziante.

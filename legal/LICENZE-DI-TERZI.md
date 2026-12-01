@@ -2,7 +2,7 @@
 **GiSquare Veicoli** · documento richiamato dal punto 6 del contratto di licenza d'uso
 
 ## Il programma
-Il programma (la pagina del simulatore, sia nella versione web sia nel file scaricato) **non contiene librerie o codice di terzi**: motore di calcolo, interfaccia, disegni dei pannelli e del veicolo, suoni (sintetizzati nel browser), esercizi, guasti e testi sono opera dell'autore.
+Il programma (la pagina del simulatore, sia nel browser sia installata come app) **non contiene librerie o codice di terzi**: motore di calcolo, interfaccia, disegni dei pannelli e del veicolo, suoni (sintetizzati nel browser), esercizi, guasti e testi sono opera dell'autore.
 
 Per costruire la pagina l'autore usa strumenti liberi che **non sono inclusi** nel programma distribuito: TypeScript (Apache License 2.0), Vite e vite-plugin-singlefile (licenza MIT), javascript-obfuscator (licenza BSD-2-Clause) e, per i controlli, Vitest (licenza MIT) e Playwright (Apache License 2.0).
 

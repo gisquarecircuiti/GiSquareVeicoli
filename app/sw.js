@@ -1,6 +1,6 @@
 // GiSquare Veicoli — copia dell'app nel browser per l'uso senza Internet.
 // I file del programma restano sul dispositivo; nessun dato viene inviato all'autore.
-const CACHE = 'gisquare-veicoli-0.10.0-mx50f1hy';
+const CACHE = 'gisquare-veicoli-0.10.0-mx5862xe';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icone/icona-192.png', 'icone/icona-512.png', 'icone/icona-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
