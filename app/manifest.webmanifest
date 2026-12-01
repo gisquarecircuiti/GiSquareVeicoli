@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "GiSquare Veicoli",
+  "short_name": "GiSquare Veicoli",
+  "description": "Laboratorio virtuale di impianti elettrici del veicolo: banco con boccole e cavetti, strumenti di misura, diagnosi dei guasti e verifiche.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1b1f",
+  "theme_color": "#0e1b1f",
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [
+    { "action": "./index.html", "accept": { "application/x-gisquare-veicoli": [".gsv"] } }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}
